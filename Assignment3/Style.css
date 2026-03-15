@@ -1,0 +1,109 @@
+    body{
+        background-color: black;
+    }
+    .circle{
+        position: relative;
+        margin: 50px auto;
+        width: 600px;
+        height: 600px;
+        background-color:blueviolet;
+        border-radius: 300px;
+    }
+               
+     .Text12{
+        font-size: 20px;
+        font-weight: bold;
+        position: absolute;
+        top: 0;
+        left: 300px;
+    }
+    .Text6{
+        font-size: 20px;
+        font-weight: bold;
+        position: absolute;
+        bottom: 0;
+        left: 300px;
+    }
+
+    .Text3{
+        font-size: 20px;
+        font-weight: bold;
+        position: absolute;
+        top: 300px;
+        Right: 0px;
+    }
+
+    .Text9{
+        font-size: 20px;
+        font-weight: bold;
+        position: absolute;
+        top: 300px;
+        left: 0px;
+    }
+
+    .Text1{
+        font-size: 20px;
+        font-weight: bold;
+        position: absolute;
+        top: 50px;
+        Right: 150px;
+    }
+
+    .Text7{
+        font-size: 20px;
+        font-weight: bold;
+        position: absolute;
+        bottom: 50px;
+        left: 150px;
+    }
+
+    .Text2{
+        font-size: 20px;
+        font-weight: bold;
+        position: absolute;
+        top: 150px;
+        Right: 50px;
+    }
+
+    .Text8{
+        font-size: 20px;
+        font-weight: bold;
+        position: absolute;
+        bottom: 150px;
+        left: 50px;
+    }
+
+    .Text4{
+        font-size: 20px;
+        font-weight: bold;
+        position: absolute;
+        bottom: 150px;
+        Right: 50px;
+    }
+
+     .Text10{
+        font-size: 20px;
+        font-weight: bold;
+        position: absolute;
+        top: 150px;
+        left: 50px;
+    }
+
+    .Text5{
+        font-size: 20px;
+        font-weight: bold;
+        position: absolute;
+        bottom: 50px;
+        Right: 150px;
+    }
+
+    .Text11{
+        font-size: 20px;
+        font-weight: bold;
+        position: absolute;
+        top: 50px;
+        left: 150px;
+    }       
+
+
+     
