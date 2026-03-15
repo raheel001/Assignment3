@@ -1,24 +1,24 @@
     body{
-        background-color: black;
+        background-color: white;
     }
     .circle{
         position: relative;
         margin: 50px auto;
         width: 600px;
         height: 600px;
-        background-color:blueviolet;
+        background-color:lightblue;
         border-radius: 300px;
     }
                
      .Text12{
-        font-size: 20px;
+        font-size: 40px;
         font-weight: bold;
         position: absolute;
         top: 0;
         left: 300px;
     }
     .Text6{
-        font-size: 20px;
+        font-size: 40px;
         font-weight: bold;
         position: absolute;
         bottom: 0;
@@ -26,23 +26,23 @@
     }
 
     .Text3{
-        font-size: 20px;
+        font-size: 40px;
         font-weight: bold;
         position: absolute;
-        top: 300px;
+        top: 275px;
         Right: 0px;
     }
 
     .Text9{
-        font-size: 20px;
+        font-size: 40px;
         font-weight: bold;
         position: absolute;
-        top: 300px;
+        top: 275px;
         left: 0px;
     }
 
     .Text1{
-        font-size: 20px;
+        font-size: 40px;
         font-weight: bold;
         position: absolute;
         top: 50px;
@@ -50,7 +50,7 @@
     }
 
     .Text7{
-        font-size: 20px;
+        font-size: 40px;
         font-weight: bold;
         position: absolute;
         bottom: 50px;
@@ -58,7 +58,7 @@
     }
 
     .Text2{
-        font-size: 20px;
+        font-size: 40px;
         font-weight: bold;
         position: absolute;
         top: 150px;
@@ -66,7 +66,7 @@
     }
 
     .Text8{
-        font-size: 20px;
+        font-size: 40px;
         font-weight: bold;
         position: absolute;
         bottom: 150px;
@@ -74,7 +74,7 @@
     }
 
     .Text4{
-        font-size: 20px;
+        font-size: 40px;
         font-weight: bold;
         position: absolute;
         bottom: 150px;
@@ -82,7 +82,7 @@
     }
 
      .Text10{
-        font-size: 20px;
+        font-size: 40px;
         font-weight: bold;
         position: absolute;
         top: 150px;
@@ -90,7 +90,7 @@
     }
 
     .Text5{
-        font-size: 20px;
+        font-size: 40px;
         font-weight: bold;
         position: absolute;
         bottom: 50px;
@@ -98,7 +98,7 @@
     }
 
     .Text11{
-        font-size: 20px;
+        font-size: 40px;
         font-weight: bold;
         position: absolute;
         top: 50px;
